@@ -7,8 +7,11 @@
       "usePercentRange": true,
       "lossRangeFrom": 0,
       "lossRangeTo": 100,
+      "weightedSelection": true,
+      "lossDropRule": "DESTROY",
       "percentChanceOfLoss": 50,
-      "canLoseSoulbound": false
+      "canLoseSoulbound": false,
+      "includeModdedInventories": true
     },
     "vanishingEnchantments": [
       "minecraft:vanishing_curse"
@@ -33,6 +36,7 @@
     "informGraveLocation": true,
     "requireItem": false,
     "requiredItem": "yigd:grave",
+    "requiredItemCount": 1,
     "requireShovelToLoot": false,
     "retrieveMethods": {
       "onClick": true,
@@ -48,7 +52,7 @@
     "claimPriority": "GRAVE",
     "graveRobbing": {
       "enabled": true,
-      "onlyMurderer": false,
+      "killerSkipWaitTime": false,
       "afterTime": 1,
       "timeUnit": "HOURS",
       "robPriority": "INVENTORY",
@@ -63,7 +67,24 @@
     },
     "treatBindingCurse": true,
     "generateGraveInVoid": true,
-    "lowestGraveY": 3,
+    "minimumGraveYLevel": [
+      {
+        "key": "minecraft:overworld",
+        "value": -60
+      },
+      {
+        "key": "minecraft:the_nether",
+        "value": 3
+      },
+      {
+        "key": "minecraft:the_end",
+        "value": 3
+      },
+      {
+        "key": "misc",
+        "value": 3
+      }
+    ],
     "generateOnlyWithinBorder": true,
     "ignoredDeathTypes": [],
     "unlockable": true,
@@ -73,6 +94,7 @@
       "spawnNbt": "{ArmorItems:[{},{},{},{id:\"minecraft:player_head\",tag:{SkullOwner:{Name:\"${owner.name}\",Id:\"${owner.uuid}\"}},Count:1b}]}"
     },
     "generateOnLastGroundPos": false,
+    "tryGenerateOnGround": false,
     "generationMaxDistance": {
       "x": 5,
       "y": 5,
@@ -81,6 +103,8 @@
     "useSoftBlockWhitelist": false,
     "useStrictBlockBlacklist": true,
     "replaceOldWhenClaimed": true,
+    "dropItemsIfDestroyed": false,
+    "notifyOwnerIfDestroyed": true,
     "persistentGraves": {
       "enabled": false,
       "showDeathDay": true,
@@ -108,7 +132,8 @@
           "value": "minecraft:dirt"
         }
       ],
-      "generateOnProtectedLand": false
+      "generateOnProtectedLand": false,
+      "generateInOwnClaim": true
     },
     "sellOutOfflinePeople": false,
     "maxBackupsPerPerson": 50,
@@ -121,10 +146,15 @@
     "respawnHunger": 20,
     "resetSaturation": true,
     "respawnSaturation": 20.0,
-    "extraItemDrops": []
+    "extraItemDrops": [],
+    "treatBindingCurse": true
   },
   "compatConfig": {
+    "enableProtectionApiCompat": true,
     "standardDropRuleInClaim": "PUT_IN_GRAVE",
+    "standardDropRuleInOwnClaim": "PUT_IN_GRAVE",
+    "enableAccessoriesCompat": true,
+    "defaultAccessoriesDropRule": "PUT_IN_GRAVE",
     "enableInventorioCompat": true,
     "defaultInventorioDropRule": "PUT_IN_GRAVE",
     "enableLevelzCompat": true,
@@ -136,7 +166,10 @@
     "enableTravelersBackpackCompat": true,
     "defaultTravelersBackpackDropRule": "PUT_IN_GRAVE",
     "enableTrinketsCompat": true,
-    "defaultTrinketsDropRule": "PUT_IN_GRAVE"
+    "defaultTrinketsDropRule": "PUT_IN_GRAVE",
+    "enableBeansBackpacksCompat": true,
+    "defaultBeansBackpacksDropRule": "PUT_IN_GRAVE",
+    "enableRespawnObelisksCompat": true
   },
   "commandConfig": {
     "mainCommand": "yigd",
@@ -160,9 +193,17 @@
     "glowingDistance": 15
   },
   "extraFeatures": {
-    "customSoulboundEnchant": true,
+    "soulboundEnchant": {
+      "enabled": true,
+      "isTreasure": true,
+      "isAvailableForEnchantedBookOffer": true,
+      "isAvailableForRandomSelection": false
+    },
     "deathSightEnchant": {
       "enabled": false,
+      "isTreasure": true,
+      "isAvailableForEnchantedBookOffer": true,
+      "isAvailableForRandomSelection": false,
       "range": 64.0,
       "targets": "PLAYER_GRAVES"
     },
@@ -171,13 +212,24 @@
       "rebindable": true,
       "required": true,
       "receiveOnRespawn": true,
+      "obtainableFromGui": false,
       "targeting": "PLAYER_GRAVE"
     },
     "deathScroll": {
       "enabled": false,
       "rebindable": false,
       "receiveOnRespawn": false,
-      "clickFunction": "VIEW_CONTENTS"
+      "clickFunction": "VIEW_CONTENTS",
+      "consumeOnUse": false,
+      "useTime": 0,
+      "useCooldown": 0
+    },
+    "graveCompass": {
+      "receiveOnRespawn": false,
+      "consumeOnUse": true,
+      "deleteWhenUnlinked": true,
+      "cloneRecoveryCompassWithGUI": false,
+      "pointToClosest": "DISABLED"
     }
   }
 }
