@@ -1,0 +1,52 @@
+{
+	"catacombs_set": {
+		"salt": 31001,
+		"separation": 8,
+		"spacing": 22
+	},
+	"deepslate_halls_set": {
+		"salt": 31005,
+		"separation": 7,
+		"spacing": 20
+	},
+	"dungeon_t2_set": {
+		"salt": 54321,
+		"separation": 10,
+		"spacing": 28
+	},
+	"frost_vaults_set": {
+		"salt": 31004,
+		"separation": 8,
+		"spacing": 24
+	},
+	"nether_bastille_set": {
+		"salt": 31006,
+		"separation": 6,
+		"spacing": 18
+	},
+	"outdoor_villa_set": {
+		"salt": 65432,
+		"separation": 8,
+		"spacing": 24
+	},
+	"overgrown_warrens_set": {
+		"salt": 31003,
+		"separation": 8,
+		"spacing": 22
+	},
+	"sandstone_tomb_set": {
+		"salt": 31002,
+		"separation": 8,
+		"spacing": 22
+	},
+	"soulfire_crypt_set": {
+		"salt": 884422,
+		"separation": 10,
+		"spacing": 28
+	},
+	"tower_dungeon_set": {
+		"salt": 12345,
+		"separation": 12,
+		"spacing": 34
+	}
+}

@@ -1,0 +1,32 @@
+{
+	"catacombs_set": {
+		"catacombs": true
+	},
+	"deepslate_halls_set": {
+		"deepslate_halls": true
+	},
+	"dungeon_t2_set": {
+		"dungeon_t2": true
+	},
+	"frost_vaults_set": {
+		"frost_vaults": true
+	},
+	"nether_bastille_set": {
+		"nether_bastille": true
+	},
+	"outdoor_villa_set": {
+		"outdoor_villa": true
+	},
+	"overgrown_warrens_set": {
+		"overgrown_warrens": true
+	},
+	"sandstone_tomb_set": {
+		"sandstone_tomb": true
+	},
+	"soulfire_crypt_set": {
+		"soulfire_crypt": true
+	},
+	"tower_dungeon_set": {
+		"tower_dungeon": true
+	}
+}

@@ -1,0 +1,132 @@
+[cave_generation]
+# Chance per chunk that a tectonic fracture starts there.
+# Range: 0.0 to 1.0. Default: 0.005
+fracture_probability = 0.005
+
+# Generate tectonic fractures.
+# Default: true
+fracture_enabled = true
+
+# Chance per chunk that a karst chamber starts there.
+# Range: 0.0 to 1.0. Default: 0.006
+karst_probability = 0.006
+
+# Generate karst chambers.
+# Default: true
+karst_enabled = true
+
+# Fill the floor of each karst chamber with a pool of water.
+# Default: true
+karst_water_enabled = true
+
+# Run a stream of water along the floor of each erosion cave.
+# Default: true
+erosion_water_enabled = true
+
+# Leave pools of lava on the floor of volcanic vents. Off leaves magma only.
+# Default: true
+volcanic_lava_enabled = true
+
+# Chance per chunk that a cenote starts there.
+# Range: 0.0 to 1.0. Default: 0.004
+cenote_probability = 0.004
+
+# Generate cenotes.
+# Default: true
+cenote_enabled = true
+
+# Chance per chunk that an erosion cave starts there.
+# Range: 0.0 to 1.0. Default: 0.006
+erosion_probability = 0.006
+
+# Generate erosion caves.
+# Default: true
+erosion_enabled = true
+
+# Chance per chunk that a sea cave starts there.
+# Range: 0.0 to 1.0. Default: 0.01
+sea_cave_probability = 0.01
+
+# Generate sea caves.
+# Default: true
+sea_cave_enabled = true
+
+# Chance per chunk that a crystal vein starts there.
+# Range: 0.0 to 1.0. Default: 0.01
+crystal_vein_probability = 0.01
+
+# Generate crystal veins.
+# Default: true
+crystal_vein_enabled = true
+
+# Chance per chunk that a volcanic vent starts there.
+# Range: 0.0 to 1.0. Default: 0.01
+volcanic_vent_probability = 0.01
+
+# Generate volcanic vents.
+# Default: true
+volcanic_vent_enabled = true
+
+# Chance per chunk that a dry passage starts there.
+# Range: 0.0 to 1.0. Default: 0.005
+dry_passage_probability = 0.005
+
+# Generate dry passages.
+# Default: true
+dry_passage_enabled = true
+
+
+[aquifers]
+# Let vanilla aquifers fill caves with water and lava. Off keeps them dry, including the lava lakes deep underground. Applies to chunks generated from then on.
+# Default: true
+aquifers_enabled = true
+
+
+[tectonic]
+# With Tectonic installed, fill its cheese and spaghetti caves with rock. Takes effect after a game restart, in chunks generated from then on.
+# Default: true
+suppress_caves = true
+
+# With Tectonic installed, fill its noodle caves with rock. Takes effect after a game restart, in chunks generated from then on.
+# Default: true
+suppress_noodle_caves = true
+
+# With Tectonic installed, fill its lava tunnels with rock. Takes effect after a game restart, in chunks generated from then on.
+# Default: true
+suppress_lava_tunnels = true
+
+# With Tectonic installed, fill its underground rivers with rock. Takes effect after a game restart, in chunks generated from then on.
+# Default: false
+suppress_underground_rivers = false
+
+
+[terralith]
+# With Terralith installed, fill its cheese, spaghetti and mega caves with rock. Takes effect after a game restart, in chunks generated from then on.
+# Default: true
+suppress_caves = true
+
+
+[yungs_better_caves]
+# With YUNG's Better Caves installed, fill its caves and caverns with rock. Takes effect after a game restart, in chunks generated from then on.
+# Default: true
+suppress_caves = true
+
+
+[client]
+# Show the cave's name each time you enter one.
+# Default: true
+discovery_subtitle_enabled = true
+
+# Award an advancement for each cave type you enter.
+# Default: true
+advancements_enabled = true
+
+# Play an ambient sound loop while you are inside a cave.
+# Default: true
+ambient_sounds_enabled = true
+
+
+[updates]
+# Once per start, reads https://alkeari.com/updates/geotectonic.json and says in chat only when a newer version of this mod is out for this Minecraft version and loader; nothing else is sent.
+# Default: true
+check_for_updates = true

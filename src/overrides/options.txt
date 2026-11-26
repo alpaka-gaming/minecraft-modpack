@@ -66,8 +66,8 @@ damageTiltStrength:1.0
 highContrast:false
 highContrastBlockOutline:false
 narratorHotkey:true
-resourcePacks:["vanilla","file/Bare Bones 1.21.11.zip","file/Alpaka-Langpack.zip","file/Alpaka-Respack.zip","file/Default-Dark-Mode-26.3-2026.9.0.zip","inventorymanagement:inventorymanagement-dark-ui"]
-incompatibleResourcePacks:["file/Bare Bones 1.21.11.zip","file/Alpaka-Langpack.zip","file/Alpaka-Respack.zip"]
+resourcePacks:["vanilla","file/Bare Bones PBR.zip","file/Bare Bones PBR Reflective.zip","file/Default-Dark-Mode-26.3-2026.9.0.zip","inventorymanagement:inventorymanagement-dark-ui"]
+incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
 chatVisibility:0

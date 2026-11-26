@@ -1,0 +1,13 @@
+{
+  "allow_robbing": false,
+  "pick_up_xp": true,
+  "allow_locating": true,
+  "compatibility_mode": false,
+  "despawn_seconds": 0,
+  "grave_look_deepslate_grave": true,
+  "grave_look_wooden_cross": true,
+  "grave_look_deepslate_tombstone": true,
+  "grave_look_soulgrave": true,
+  "grave_cardinal_facing_only": true,
+  "user_set_allow_locating": true
+}
